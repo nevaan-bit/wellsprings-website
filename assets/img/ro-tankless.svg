@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" role="img" aria-label="Tankless reverse osmosis drinking water system">
+  <title>7-stage tankless reverse osmosis system</title>
+  <defs>
+    <linearGradient id="r_body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9edf3"/><stop offset=".18" stop-color="#ffffff"/>
+      <stop offset=".72" stop-color="#f2f5f9"/><stop offset="1" stop-color="#d5dce6"/>
+    </linearGradient>
+    <linearGradient id="r_panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3e6e"/><stop offset="1" stop-color="#0e1f38"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="130" cy="256" rx="76" ry="9" fill="#0e1f38" opacity=".12"/>
+
+  <!-- faucet feed line -->
+  <path d="M196 66 Q232 66 232 110 L232 200" stroke="#8fa3bd" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- main body -->
+  <rect x="52" y="40" width="144" height="208" rx="18" fill="url(#r_body)" stroke="#c3cbd8" stroke-width="2"/>
+  <rect x="52" y="40" width="144" height="208" rx="18" fill="none" stroke="#ffffff" stroke-width="1" opacity=".8"/>
+
+  <!-- display panel -->
+  <rect x="70" y="60" width="108" height="54" rx="10" fill="url(#r_panel)"/>
+  <rect x="82" y="74" width="46" height="7" rx="3.5" fill="#4FB3D9"/>
+  <rect x="82" y="88" width="30" height="5" rx="2.5" fill="#F5EFDF" opacity=".6"/>
+  <circle cx="158" cy="84" r="10" fill="#4FB3D9" opacity=".25"/>
+  <circle cx="158" cy="84" r="5" fill="#4FB3D9"/>
+
+  <!-- filter bays -->
+  <g>
+    <rect x="70" y="130" width="30" height="98" rx="10" fill="#e4e9f0" stroke="#c3cbd8" stroke-width="1.6"/>
+    <rect x="75" y="140" width="20" height="78" rx="8" fill="#2E5C96" opacity=".2"/>
+    <rect x="110" y="130" width="30" height="98" rx="10" fill="#e4e9f0" stroke="#c3cbd8" stroke-width="1.6"/>
+    <rect x="115" y="140" width="20" height="78" rx="8" fill="#4FB3D9" opacity=".3"/>
+    <rect x="150" y="130" width="30" height="98" rx="10" fill="#e4e9f0" stroke="#c3cbd8" stroke-width="1.6"/>
+    <rect x="155" y="140" width="20" height="78" rx="8" fill="#1D3E6E" opacity=".18"/>
+  </g>
+  <g fill="#8fa3bd">
+    <circle cx="85" cy="238" r="4"/><circle cx="125" cy="238" r="4"/><circle cx="165" cy="238" r="4"/>
+  </g>
+
+  <!-- side highlight -->
+  <rect x="60" y="56" width="8" height="176" rx="4" fill="#ffffff" opacity=".85"/>
+
+  <!-- water drop badge -->
+  <g transform="translate(206 200)">
+    <circle cx="0" cy="0" r="22" fill="#4FB3D9"/>
+    <path d="M0 -12c0 6.5 6 9.4 6 15.2C6 8 3.2 11 0 11s-6-3-6-7.8C-6 -2.6 0 -5.5 0 -12z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" role="img" aria-label="Tank style under sink reverse osmosis system">
+  <title>5-stage under-sink reverse osmosis system with storage tank</title>
+  <defs>
+    <linearGradient id="rt_tank" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16305a"/><stop offset=".22" stop-color="#2E5C96"/>
+      <stop offset=".55" stop-color="#4a7ab8"/><stop offset="1" stop-color="#16305a"/>
+    </linearGradient>
+    <linearGradient id="rt_can" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dfe5ee"/><stop offset=".25" stop-color="#ffffff"/>
+      <stop offset=".75" stop-color="#eef1f6"/><stop offset="1" stop-color="#cad2de"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="86" cy="256" rx="52" ry="8" fill="#0e1f38" opacity=".12"/>
+  <ellipse cx="212" cy="256" rx="56" ry="8" fill="#0e1f38" opacity=".12"/>
+
+  <!-- storage tank -->
+  <rect x="42" y="84" width="88" height="164" rx="30" fill="url(#rt_tank)"/>
+  <rect x="42" y="84" width="88" height="164" rx="30" fill="none" stroke="#0e1f38" stroke-width="2" opacity=".32"/>
+  <rect x="52" y="102" width="9" height="130" rx="4.5" fill="#fff" opacity=".16"/>
+  <rect x="72" y="66" width="28" height="22" rx="6" fill="#8fa3bd"/>
+  <circle cx="86" cy="62" r="8" fill="#5b6d87"/>
+  <rect x="58" y="152" width="56" height="26" rx="5" fill="#F5EFDF" opacity=".92"/>
+  <rect x="65" y="160" width="42" height="3" rx="1.5" fill="#1D3E6E"/>
+  <rect x="65" y="167" width="26" height="3" rx="1.5" fill="#2E5C96" opacity=".7"/>
+
+  <!-- tubing -->
+  <path d="M100 66 Q150 50 168 96" stroke="#8fa3bd" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- filter bank -->
+  <rect x="152" y="86" width="120" height="16" rx="7" fill="#5b6d87"/>
+  <g>
+    <rect x="158" y="98" width="32" height="132" rx="14" fill="url(#rt_can)" stroke="#c3cbd8" stroke-width="1.8"/>
+    <rect x="164" y="112" width="20" height="104" rx="10" fill="#2E5C96" opacity=".18"/>
+    <rect x="196" y="98" width="32" height="132" rx="14" fill="url(#rt_can)" stroke="#c3cbd8" stroke-width="1.8"/>
+    <rect x="202" y="112" width="20" height="104" rx="10" fill="#4FB3D9" opacity=".28"/>
+    <rect x="234" y="98" width="32" height="132" rx="14" fill="url(#rt_can)" stroke="#c3cbd8" stroke-width="1.8"/>
+    <rect x="240" y="112" width="20" height="104" rx="10" fill="#1D3E6E" opacity=".16"/>
+  </g>
+  <g fill="#8fa3bd">
+    <circle cx="174" cy="240" r="4"/><circle cx="212" cy="240" r="4"/><circle cx="250" cy="240" r="4"/>
+  </g>
+</svg>

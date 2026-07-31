@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local screenshots / scratch output from build checks
+_screens/
+
+# Never commit credentials — this site needs none, but belt and braces
+.env
+.env.*
+*.pem
+*.key

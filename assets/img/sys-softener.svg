@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" role="img" aria-label="Water softener with brine tank">
+  <title>Water softener — resin tank with brine tank</title>
+  <defs>
+    <linearGradient id="s_tank" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#16305a"/><stop offset=".22" stop-color="#2E5C96"/>
+      <stop offset=".55" stop-color="#4a7ab8"/><stop offset="1" stop-color="#16305a"/>
+    </linearGradient>
+    <linearGradient id="s_brine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9c0a6"/><stop offset=".3" stop-color="#efe7d1"/>
+      <stop offset=".7" stop-color="#e2d8bd"/><stop offset="1" stop-color="#bdb499"/>
+    </linearGradient>
+    <linearGradient id="s_head" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#37455c"/><stop offset=".4" stop-color="#5b6d87"/><stop offset="1" stop-color="#2b3648"/>
+    </linearGradient>
+    <clipPath id="s_c1"><rect x="30" y="86" width="86" height="156" rx="26"/></clipPath>
+    <clipPath id="s_c2"><rect x="168" y="118" width="104" height="124" rx="14"/></clipPath>
+  </defs>
+
+  <ellipse cx="73" cy="252" rx="56" ry="8" fill="#0e1f38" opacity=".12"/>
+  <ellipse cx="220" cy="252" rx="62" ry="8" fill="#0e1f38" opacity=".12"/>
+
+  <g stroke="#8fa3bd" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M6 66 H30"/><path d="M116 66 H150"/>
+  </g>
+  <!-- brine line -->
+  <path d="M116 78 Q150 78 150 108 T196 118" stroke="#8fa3bd" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- resin tank -->
+  <rect x="30" y="42" width="86" height="48" rx="12" fill="url(#s_head)"/>
+  <rect x="38" y="50" width="40" height="20" rx="4" fill="#0e1f38"/>
+  <rect x="42" y="55" width="22" height="3.5" rx="1.75" fill="#4FB3D9"/>
+  <circle cx="98" cy="60" r="8" fill="#8fa3bd"/><circle cx="98" cy="60" r="3.5" fill="#42536c"/>
+  <rect x="30" y="86" width="86" height="156" rx="26" fill="url(#s_tank)"/>
+  <g clip-path="url(#s_c1)">
+    <rect x="30" y="102" width="86" height="112" fill="#F5EFDF" opacity=".2"/>
+    <rect x="68" y="86" width="9" height="156" fill="#F5EFDF" opacity=".2"/>
+  </g>
+  <rect x="40" y="102" width="9" height="124" rx="4.5" fill="#fff" opacity=".16"/>
+  <rect x="30" y="86" width="86" height="156" rx="26" fill="none" stroke="#0e1f38" stroke-width="2" opacity=".32"/>
+  <rect x="48" y="162" width="50" height="24" rx="5" fill="#F5EFDF" opacity=".92"/>
+  <rect x="54" y="169" width="38" height="3" rx="1.5" fill="#1D3E6E"/>
+  <rect x="54" y="176" width="24" height="3" rx="1.5" fill="#2E5C96" opacity=".7"/>
+
+  <!-- brine tank -->
+  <rect x="168" y="118" width="104" height="124" rx="14" fill="url(#s_brine)"/>
+  <g clip-path="url(#s_c2)">
+    <rect x="168" y="186" width="104" height="56" fill="#ffffff" opacity=".7"/>
+    <g fill="#ffffff" opacity=".85">
+      <rect x="180" y="192" width="12" height="10" rx="2"/><rect x="200" y="198" width="14" height="9" rx="2"/>
+      <rect x="224" y="190" width="11" height="11" rx="2"/><rect x="244" y="200" width="13" height="9" rx="2"/>
+      <rect x="192" y="212" width="13" height="10" rx="2"/><rect x="222" y="214" width="15" height="9" rx="2"/>
+    </g>
+  </g>
+  <rect x="162" y="104" width="116" height="20" rx="8" fill="#d6ccb2"/>
+  <rect x="168" y="118" width="104" height="124" rx="14" fill="none" stroke="#a89d80" stroke-width="2" opacity=".6"/>
+  <rect x="178" y="132" width="9" height="96" rx="4.5" fill="#fff" opacity=".55"/>
+</svg>

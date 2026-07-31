@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-label="Whole-home water filtration system with a reverse osmosis drinking water unit">
+  <title>Wellspring whole-home system with free reverse osmosis drinking water unit</title>
+  <defs>
+    <radialGradient id="h_glow" cx=".5" cy=".42" r=".62">
+      <stop offset="0" stop-color="#4FB3D9" stop-opacity=".38"/>
+      <stop offset=".62" stop-color="#4FB3D9" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#4FB3D9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h_tankA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f2545"/><stop offset=".2" stop-color="#2E5C96"/>
+      <stop offset=".55" stop-color="#5f8cc4"/><stop offset="1" stop-color="#0f2545"/>
+    </linearGradient>
+    <linearGradient id="h_tankB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d2340"/><stop offset=".2" stop-color="#25497a"/>
+      <stop offset=".55" stop-color="#4a75ab"/><stop offset="1" stop-color="#0d2340"/>
+    </linearGradient>
+    <linearGradient id="h_head" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a495f"/><stop offset=".4" stop-color="#6f819a"/><stop offset="1" stop-color="#2b3648"/>
+    </linearGradient>
+    <linearGradient id="h_ro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dfe6f0"/><stop offset=".2" stop-color="#ffffff"/>
+      <stop offset=".75" stop-color="#eef2f8"/><stop offset="1" stop-color="#c7d0de"/>
+    </linearGradient>
+    <clipPath id="h_cA"><rect x="86" y="120" width="92" height="180" rx="28"/></clipPath>
+    <clipPath id="h_cB"><rect x="232" y="120" width="92" height="180" rx="28"/></clipPath>
+    <linearGradient id="h_floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="280" cy="210" r="220" fill="url(#h_glow)"/>
+
+  <!-- floor -->
+  <ellipse cx="270" cy="330" rx="230" ry="26" fill="url(#h_floor)"/>
+  <ellipse cx="132" cy="312" rx="62" ry="9" fill="#000" opacity=".22"/>
+  <ellipse cx="278" cy="312" rx="62" ry="9" fill="#000" opacity=".22"/>
+
+  <!-- header plumbing -->
+  <g stroke="#93a6c0" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M40 96 H86"/><path d="M178 96 H232"/><path d="M324 96 H392"/>
+  </g>
+  <g stroke="#cfdae8" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <path d="M42 92 H84"/><path d="M180 92 H230"/><path d="M326 92 H390"/>
+  </g>
+  <!-- drop to RO -->
+  <path d="M392 96 Q432 96 432 160 L432 268" stroke="#93a6c0" stroke-width="8" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== Tank A : carbon ===== -->
+  <rect x="86" y="70" width="92" height="52" rx="13" fill="url(#h_head)"/>
+  <rect x="95" y="80" width="44" height="22" rx="5" fill="#0e1f38"/>
+  <rect x="100" y="86" width="24" height="4" rx="2" fill="#4FB3D9"/>
+  <rect x="100" y="93" width="14" height="4" rx="2" fill="#4FB3D9" opacity=".55"/>
+  <circle cx="159" cy="91" r="9" fill="#93a6c0"/><circle cx="159" cy="91" r="4" fill="#42536c"/>
+  <rect x="86" y="120" width="92" height="180" rx="28" fill="url(#h_tankA)"/>
+  <g clip-path="url(#h_cA)">
+    <rect x="86" y="136" width="92" height="128" fill="#0e1f38" opacity=".42"/>
+    <rect x="86" y="264" width="92" height="36" fill="#0e1f38" opacity=".2"/>
+    <rect x="127" y="120" width="10" height="180" fill="#F5EFDF" opacity=".18"/>
+  </g>
+  <rect x="98" y="138" width="10" height="146" rx="5" fill="#fff" opacity=".18"/>
+  <rect x="86" y="120" width="92" height="180" rx="28" fill="none" stroke="#0a1830" stroke-width="2.5" opacity=".45"/>
+  <rect x="104" y="200" width="56" height="28" rx="6" fill="#F5EFDF" opacity=".95"/>
+  <rect x="111" y="209" width="42" height="3.5" rx="1.75" fill="#1D3E6E"/>
+  <rect x="111" y="217" width="26" height="3.5" rx="1.75" fill="#2E5C96" opacity=".7"/>
+
+  <!-- ===== Tank B : resin ===== -->
+  <rect x="232" y="70" width="92" height="52" rx="13" fill="url(#h_head)"/>
+  <rect x="241" y="80" width="44" height="22" rx="5" fill="#0e1f38"/>
+  <rect x="246" y="86" width="24" height="4" rx="2" fill="#4FB3D9"/>
+  <rect x="246" y="93" width="14" height="4" rx="2" fill="#4FB3D9" opacity=".55"/>
+  <circle cx="305" cy="91" r="9" fill="#93a6c0"/><circle cx="305" cy="91" r="4" fill="#42536c"/>
+  <rect x="232" y="120" width="92" height="180" rx="28" fill="url(#h_tankB)"/>
+  <g clip-path="url(#h_cB)">
+    <rect x="232" y="140" width="92" height="124" fill="#F5EFDF" opacity=".2"/>
+    <rect x="273" y="120" width="10" height="180" fill="#F5EFDF" opacity=".18"/>
+  </g>
+  <rect x="244" y="140" width="10" height="144" rx="5" fill="#fff" opacity=".18"/>
+  <rect x="232" y="120" width="92" height="180" rx="28" fill="none" stroke="#0a1830" stroke-width="2.5" opacity=".45"/>
+  <rect x="250" y="200" width="56" height="28" rx="6" fill="#F5EFDF" opacity=".95"/>
+  <rect x="257" y="209" width="42" height="3.5" rx="1.75" fill="#1D3E6E"/>
+  <rect x="257" y="217" width="26" height="3.5" rx="1.75" fill="#2E5C96" opacity=".7"/>
+
+  <!-- ===== RO unit (front right) ===== -->
+  <g transform="translate(372 176)">
+    <ellipse cx="60" cy="152" rx="58" ry="9" fill="#000" opacity=".22"/>
+    <rect x="8" y="0" width="104" height="148" rx="16" fill="url(#h_ro)" stroke="#b9c4d4" stroke-width="2"/>
+    <rect x="22" y="16" width="76" height="38" rx="9" fill="#12294a"/>
+    <rect x="32" y="26" width="34" height="6" rx="3" fill="#4FB3D9"/>
+    <rect x="32" y="38" width="22" height="4.5" rx="2.25" fill="#F5EFDF" opacity=".6"/>
+    <circle cx="86" cy="35" r="7" fill="#4FB3D9"/>
+    <g>
+      <rect x="22" y="66" width="22" height="66" rx="8" fill="#e6ebf2" stroke="#c3cbd8" stroke-width="1.4"/>
+      <rect x="26" y="73" width="14" height="52" rx="6" fill="#2E5C96" opacity=".2"/>
+      <rect x="49" y="66" width="22" height="66" rx="8" fill="#e6ebf2" stroke="#c3cbd8" stroke-width="1.4"/>
+      <rect x="53" y="73" width="14" height="52" rx="6" fill="#4FB3D9" opacity=".3"/>
+      <rect x="76" y="66" width="22" height="66" rx="8" fill="#e6ebf2" stroke="#c3cbd8" stroke-width="1.4"/>
+      <rect x="80" y="73" width="14" height="52" rx="6" fill="#1D3E6E" opacity=".18"/>
+    </g>
+    <rect x="14" y="12" width="7" height="124" rx="3.5" fill="#ffffff" opacity=".9"/>
+    <!-- FREE ribbon -->
+    <g transform="translate(60 -22)">
+      <rect x="-72" y="-16" width="144" height="30" rx="15" fill="#F5EFDF"/>
+      <text x="0" y="4.5" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.2" fill="#1D3E6E">INCLUDED FREE</text>
+    </g>
+  </g>
+
+  <!-- floating droplets -->
+  <g fill="#4FB3D9" opacity=".55">
+    <path d="M470 78c0-9 6-13 6-21 0-6.5-4-11-6-13-2 2-6 6.5-6 13 0 8 6 12 6 21z"/>
+    <path d="M42 200c0-6 4-8.7 4-14 0-4.3-2.7-7.3-4-8.7-1.3 1.4-4 4.4-4 8.7 0 5.3 4 8 4 14z" opacity=".7"/>
+    <path d="M508 246c0-6.8 4.5-9.8 4.5-15.8 0-4.9-3-8.3-4.5-9.8-1.5 1.5-4.5 4.9-4.5 9.8 0 6 4.5 9 4.5 15.8z" opacity=".5"/>
+  </g>
+</svg>
